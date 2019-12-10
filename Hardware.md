@@ -10,5 +10,7 @@ Current Materials:
 
 
 Links to Videos:
-Stepper Motors:
-https://www.youtube.com/watch?v=bkqoKWP4Oy4
+
+Stepper Motors:https://www.youtube.com/watch?v=bkqoKWP4Oy4
+
+GCode: https://www.simplify3d.com/support/articles/3d-printing-gcode-tutorial/
